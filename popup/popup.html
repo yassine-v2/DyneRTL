@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DyneRTL</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <img class="logo-icon" src="../icons/icon128.png" alt="DyneRTL" />
+        <div>
+          <h1 class="title">DyneRTL</h1>
+          <p class="subtitle">Arabic RTL Auto-Detect</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="body">
+      <label class="row" for="toggle">
+        <div class="row-text">
+          <span class="row-label">Enable on this page</span>
+          <span class="row-desc" id="status-text">Detecting Arabic text</span>
+        </div>
+        <div class="toggle-wrap">
+          <input type="checkbox" id="toggle" />
+          <span class="slider"></span>
+        </div>
+      </label>
+    </main>
+
+    <footer class="footer">
+      <p>Targets claude.ai &mdash; runs entirely locally</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
